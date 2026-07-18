@@ -125,7 +125,7 @@ kann notfalls nur gezeigt (nicht live gerechnet) werden — Screenshot vorbereit
 ## Generalprobe (vor dem 22.07. erledigen)
 
 1. `python src_build/smoke_test.py` → 21/21 Checks grün.
-2. Repo auf GitHub pushen, `DEIN-GITHUB-NAME` in allen 4 Notebooks ersetzen,
+2. Repo auf GitHub pushen, `JBderLeuchtturm` in allen 4 Notebooks ersetzen,
    Colab-Links testen.
 3. **Alle 4 Lösungs-Notebooks einmal komplett in Colab durchlaufen lassen** und
    abhaken: Ü1–Ü4-Selbsttests grün · Falle antwortet „maximal zwei Tage" aus
@@ -133,3 +133,4 @@ kann notfalls nur gezeigt (nicht live gerechnet) werden — Screenshot vorbereit
    2025er-Richtlinie · NB 04 läuft durch.
 4. Benchmark-Zahlen + `benchmark_ergebnis.png` in die Ergebnis-Folien übernehmen.
 5. Screenshot-Backup der wichtigsten Outputs (falls WLAN im Raum ausfällt).
+

@@ -28,10 +28,10 @@ Alle Teilnehmenden können mitmachen, **ohne irgendetwas zu kaufen**:
 ### Variante A · Google Colab (empfohlen für Teilnehmende)
 
 1. **Einmalig durch die Moderation:** Dieses Repository öffentlich auf GitHub hochladen
-   und in allen vier Notebooks in der Setup-Zelle den Platzhalter `DEIN-GITHUB-NAME`
+   und in allen vier Notebooks in der Setup-Zelle den Platzhalter `JBderLeuchtturm`
    in `DATA_URL` ersetzen (Suchen & Ersetzen, 1 Minute).
 2. Teilnehmende öffnen die Notebooks direkt in Colab:
-   `https://colab.research.google.com/github/DEIN-GITHUB-NAME/rag-advanced-workshop/blob/main/notebooks/01_naive_rag.ipynb`
+   `https://colab.research.google.com/github/JBderLeuchtturm/rag-advanced-workshop/blob/main/notebooks/01_naive_rag.ipynb`
    (analog für 02–04). Die Daten lädt die Setup-Zelle automatisch von GitHub.
 3. Alternativ ohne GitHub: Notebook-Dateien + `data/`-Ordner in Colab hochladen.
 
@@ -88,3 +88,4 @@ Jede Übung hat eine ✅-Selbsttest-Zelle — läuft sie fehlerfrei, ist die Üb
 Datenkonsistenz, BM25-Lehr-Momente inkl. Falle, RRF, Antwort-Extraktion, Metriken).
 Die modellabhängigen Pfade einmal komplett durchlaufen lassen — Checkliste
 „Generalprobe" im Moderationsleitfaden.
+
